@@ -29,8 +29,20 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 
 |Commande|Utilité||
 |:---|:---:|---:|
-|ps aux > processus.txt|Lister les process en cours et enregistrer dans un fichier|
-|find /root -type f -mmin -1440|Trouver fichier modifier des 24H|
-|wc -l /chemin/du/fichier|Compter nombre de lignes fichier|
+|ps aux > processus.txt|Lister les process en cours et les enregistrer dans un fichier|
+|find /root -type f -mmin -1440|Trouver fichiers modifiés des dernières 24H|
+|wc -l /chemin/du/fichier|Compter nombre de lignes d'un fichier|
 
-## **Scripts Bash** : 
+## ** Extrait Script Bash** : 
+
+### Script de backup : 
+
+```bash
+SOURCE_DIR="/srv/valmont"
+BACKUP_DIR="/srv/valmont/backups"
+TIMESTAMP="$(date +"%Y-%m-%d-%H-%M-%S")"
+ARCHIVE_NAME="valmont_backups_${TIMESTAMP}.tar.gz"
+ARCHIVE_PATH="${BACKUP_DIR}/${ARCHIVE_NAME}"
+
+tar -czf "$ARCHIVE_PATH" --exclude="backups" --exclude="./backups" -C /srv valmont
+```
