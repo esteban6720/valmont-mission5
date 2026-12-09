@@ -5,10 +5,10 @@
 ## **Table des matières** : 
 
 -[Contexte de la mission](#contexte-)
--[Préparation de l'environnement](##)
--[Gestion des utilisateurs et de l'environnement](##)
--[Manipulation des commandes Linux](##)
--[Scripts Bash](##)
+-[Préparation de l'environnement](#préparation-de-lenvironnement-)
+-[Gestion des utilisateurs et de l'environnement](#gestion-des-utilisateurs-et-de-lenvironnement-)
+-[Manipulation des commandes Linux](#manipulation-des-commandes-linux-)
+-[Scripts Bash](#extrait-script-bash-)
 
 ## **Contexte** : 
 
@@ -33,7 +33,7 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 |find /root -type f -mmin -1440|Trouver fichiers modifiés des dernières 24H|
 |wc -l /chemin/du/fichier|Compter nombre de lignes d'un fichier|
 
-## ** Extrait Script Bash** : 
+## **Extrait Script Bash** : 
 
 ### Script de backup : 
 
