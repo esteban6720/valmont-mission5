@@ -16,7 +16,7 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 
 ## **Préparation de l'environnement** : 
 
-![Image prep de l'environnement](valmont-mission5/image.png)
+![Image prep de l'environnement](img/image.png)
 
 ## **Gestion des utilisateurs et de l'environnement** : 
 
