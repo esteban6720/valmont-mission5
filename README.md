@@ -27,4 +27,10 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 
 ## **Manipulation des commandes Linux** :
 
+|Commande|Utilité||
+|:---|:---:|---:|
+|ps aux > processus.txt|Lister les process en cours et enregistrer dans un fichier|
+|find /root -type f -mmin -1440|Trouver fichier modifier des 24H|
+|wc -l /chemin/du/fichier|Compter nombre de lignes fichier|
+
 ## **Scripts Bash** : 
