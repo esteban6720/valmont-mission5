@@ -20,6 +20,11 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 
 ## **Gestion des utilisateurs et de l'environnement** : 
 
+1. Création Groupe Valmont et Groupe Staff
+2. Création des 3 utilisateurs
+3. Ajouts des utilisateurs aux groupes
+4. Création des dossiers pour les groupes
+
 ## **Manipulation des commandes Linux** :
 
 ## **Scripts Bash** : 
