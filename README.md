@@ -8,7 +8,7 @@
 -[Préparation de l'environnement](#préparation-de-lenvironnement-) \
 -[Gestion des utilisateurs et de l'environnement](#gestion-des-utilisateurs-et-de-lenvironnement-) \
 -[Manipulation des commandes Linux](#manipulation-des-commandes-linux-) \
--[Extrait Scripts Bash](#extrait-script-bash-)
+-[Extrait Scripts Bash](#extrait-scripts-bash-)
 
 ## **Contexte de la mission** : 
 
@@ -33,7 +33,7 @@ L'aéroport de Valmont souhaite modifier son environnement informatique pour le 
 |find /root -type f -mmin -1440|Trouver fichiers modifiés des dernières 24H|
 |wc -l /chemin/du/fichier|Compter nombre de lignes d'un fichier|
 
-## **Extrait Script Bash** : 
+## **Extrait Scripts Bash** : 
 
 ### Script de backup : 
 
