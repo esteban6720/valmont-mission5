@@ -8,11 +8,11 @@
 -[Préparation de l'environnement](#préparation-de-lenvironnement-) \
 -[Gestion des utilisateurs et de l'environnement](#gestion-des-utilisateurs-et-de-lenvironnement-) \
 -[Manipulation des commandes Linux](#manipulation-des-commandes-linux-) \
--[Scripts Bash](#extrait-script-bash-) \
+-[Extrait Scripts Bash](#extrait-script-bash-)
 
-## **Contexte** : 
+## **Contexte de la mission** : 
 
-L'aéroport de Valmont souhaite modifier son environnement informatique pour le rendre plus performant, Ici, nous mettrons en place un serveur Linux sécurisé dédié aux services internes de l'aéroport
+L'aéroport de Valmont souhaite modifier son environnement informatique pour le rendre plus performant \ Ici, nous mettrons en place un serveur Linux sécurisé dédié aux services internes de l'aéroport.
 
 ## **Préparation de l'environnement** : 
 
